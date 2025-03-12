@@ -43,7 +43,7 @@ A-serverでは`request_type`と`room`と`username`と`data`を指定してデー
 {
   "request_type": "get_nth",
   "room": "test",
-  "data": "2"
+  "data": 2
 }
 </code></pre>
 サーバーの`test`という`room`に保存されているデータの`2`番目を取得するコードです。
@@ -78,7 +78,7 @@ A-serverでは`request_type`と`room`と`username`と`data`を指定してデー
 {
   "request_type": "delete_nth",
   "room": "test",
-  "data": "2"
+  "data": 2
 }
 </pre></code>
 サーバーの`test`という`room`に保存されているデータの`2`番目のデータを削除するコードです。
