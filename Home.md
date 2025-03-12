@@ -60,7 +60,7 @@ A-serverでは`request_type`と`room`と`username`と`data`を指定してデー
 </pre></code>
 サーバーの`test`という`room`に保存されている`neguchi`のデータを取得するコードです。
 
-##delete_all
+## delete_all
 `delete_all`は、サーバーの`room`に保存してあるデータをすべて削除します。
 ### サンプル
 <pre><code>
